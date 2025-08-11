@@ -49,9 +49,9 @@ Com os dados tratados e as medidas prontas, o foco foi criar um dashboard limpo,
 
 ## 📷 Capturas de Tela
 
-| Dashboard Final | Modelo de Relacionamento |
-|-----------------|--------------------------|
-| ![Dashboard](screenshots/dashboard_brasileiro2024.jpg) | ![Relacionamento](screenshots/relacionamento.jpg) |
+| Dashboard Final | Modelo de Relacionamento | Dica de Página (interação com card dos jogadores) |
+|-----------------|--------------------------|---------------------------------------------------| 
+| ![Dashboard](screenshots/dashboard_brasileiro2024.jpg) | ![Relacionamento](screenshots/relacionamento.jpg) | ![Tooltip](screenshots/page_tooltip.jpg)
 
 ## 🎯 Desafios e Aprendizados
 O maior aprendizado deste projeto foi a constatação de que **a qualidade de um dashboard é diretamente dependente da qualidade do processo de ETL**. A resolução de problemas como a falta de uma chave para as rodadas exigiu um raciocínio lógico que conecta conhecimentos de diferentes ferramentas (similar a `JOINs` em SQL e `PROCV` em Excel) e reforçou a importância de um tratamento de dados robusto e criativo. Sem dados consistentes, a melhor visualização perde seu valor.
